@@ -1,0 +1,34 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+.pytest_cache/
+
+# Secrets & credentials
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+
+# Runtime logs & emergency notice logs
+*.log
+*.log.*
+notice.txt
+*notice*.txt
+
+# Persistent runtime state, backups & temporary files
+hotel_state.json*
+*.bak
+*.tmp
+
+# Runtime manual control files
+blocked_rooms.json
+operator_commands.json
+
+# Virtual environments & editor artifacts
+.venv/
+venv/
+.vscode/
+.idea/
